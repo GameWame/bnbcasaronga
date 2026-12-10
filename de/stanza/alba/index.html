@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alba - Casa Ronga B&B</title>
+    <meta name="description" content="Ein komfortables, funktionales Zimmer, ideal für einen günstigen Aufenthalt ohne Verzicht auf Qualität.">
+
+    <script>
+        (function() {
+            var savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+
+    <style>
+        .theme-icon-dark, .logo-dark-mode { display: none !important; }
+        [data-theme="dark"] .theme-icon-light, [data-theme="dark"] .logo-light-mode { display: none !important; }
+        [data-theme="dark"] .theme-icon-dark, [data-theme="dark"] .logo-dark-mode { display: inline-block !important; }
+    </style>
+
+    
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Casa Ronga B&B">
+    <meta property="og:locale" content="de">
+    <meta property="og:title" content="Alba - Casa Ronga B&B">
+    <meta property="og:description" content="Ein komfortables, funktionales Zimmer, ideal für einen günstigen Aufenthalt ohne Verzicht auf Qualität.">
+    <meta property="og:url" content="https://www.bnbcasaronga.com/de/stanza/alba/">
+    <meta property="og:image" content="https://www.bnbcasaronga.com/static/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/static/images/logo_light_new.png">
+    <link rel="preload" as="image" href="/static/images/logo_light_new.png">
+    <link rel="preload" as="image" href="/static/images/logo_dark_new.png">
+
+    
+    
+    <link rel="canonical" href="https://www.bnbcasaronga.com/de/stanza/alba/">
+    
+    
+
+    
+    
+        
+    <link rel="alternate" hreflang="it" href="https://www.bnbcasaronga.com/it/stanza/alba/">
+        
+    <link rel="alternate" hreflang="en" href="https://www.bnbcasaronga.com/en/stanza/alba/">
+        
+    <link rel="alternate" hreflang="fr" href="https://www.bnbcasaronga.com/fr/stanza/alba/">
+        
+    <link rel="alternate" hreflang="de" href="https://www.bnbcasaronga.com/de/stanza/alba/">
+        
+    <link rel="alternate" hreflang="es" href="https://www.bnbcasaronga.com/es/stanza/alba/">
+        
+    <link rel="alternate" hreflang="x-default" href="https://www.bnbcasaronga.com/it/stanza/alba/">
+    
+
+    
+    <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/static/vendor/fonts/fonts.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/de/">
+                <img src="/static/images/logo_light_new.png" alt="Logo Casa Ronga" class="me-2 logo-light-mode" style="height: 40px; width: auto; object-fit: contain;">
+                <img src="/static/images/logo_dark_new.png" alt="Logo Casa Ronga" class="me-2 logo-dark-mode" style="height: 40px; width: auto; object-fit: contain;">
+                <span>Casa Ronga</span>
+            </a>
+            
+            <div class="navbar-utility d-flex align-items-center ms-auto order-lg-last">
+                <button class="btn nav-link" id="theme-switcher" aria-label="Helles/dunkles Design wechseln">
+                    <i class="bi bi-sun-fill theme-icon-light"></i>
+                    <i class="bi bi-moon-stars-fill theme-icon-dark"></i>
+                </button>
+
+                <div class="dropdown">
+                    <button class="btn nav-link dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-globe2"></i> <span>DE</span>
+                    </button>
+                    
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/it/stanza/alba/"
+                               hreflang="it" lang="it">Italiano</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/en/stanza/alba/"
+                               hreflang="en" lang="en">English</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/fr/stanza/alba/"
+                               hreflang="fr" lang="fr">Français</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item active"
+                               href="/de/stanza/alba/"
+                               hreflang="de" lang="de">Deutsch</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/es/stanza/alba/"
+                               hreflang="es" lang="es">Español</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+
+                <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menü öffnen">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/de/">Startseite</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/de/attivita/">Aktivitäten</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/de/stanze/">Zimmer</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/de/galleria/">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/de/contatti/">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        
+<div class="container my-5">
+
+    <div class="text-center mb-5">
+        <span class="display-4">🌅</span>
+        <h1 class="section-title" style="color: #DAA520;">Alba</h1>
+        <p class="lead text-muted">Gemütlich und funktional</p>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-7 mb-4">
+            <div id="roomCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner rounded shadow">
+                    
+                    
+                    
+                    <div class="carousel-item active">
+                        
+                        <div class="room-foto" style="--foto: url('/static/images/stanze/alba/01.webp');">
+                            <img src="/static/images/stanze/alba/01.webp"
+                                 class="room-foto-intera"
+                                 alt="Foto 1 von Alba"
+                                 loading="eager"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="carousel-item ">
+                        
+                        <div class="room-foto" style="--foto: url('/static/images/stanze/alba/02.webp');">
+                            <img src="/static/images/stanze/alba/02.webp"
+                                 class="room-foto-intera"
+                                 alt="Foto 2 von Alba"
+                                 loading="lazy"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="carousel-item ">
+                        
+                        <div class="room-foto" style="--foto: url('/static/images/stanze/alba/03.webp');">
+                            <img src="/static/images/stanze/alba/03.webp"
+                                 class="room-foto-intera"
+                                 alt="Foto 3 von Alba"
+                                 loading="lazy"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="carousel-item ">
+                        
+                        <div class="room-foto" style="--foto: url('/static/images/stanze/alba/04.webp');">
+                            <img src="/static/images/stanze/alba/04.webp"
+                                 class="room-foto-intera"
+                                 alt="Foto 4 von Alba"
+                                 loading="lazy"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="carousel-item ">
+                        
+                        <div class="room-foto" style="--foto: url('/static/images/stanze/alba/05.webp');">
+                            <img src="/static/images/stanze/alba/05.webp"
+                                 class="room-foto-intera"
+                                 alt="Foto 5 von Alba"
+                                 loading="lazy"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="carousel-item ">
+                        
+                        <div class="room-foto" style="--foto: url('/static/images/stanze/alba/06.webp');">
+                            <img src="/static/images/stanze/alba/06.webp"
+                                 class="room-foto-intera"
+                                 alt="Foto 6 von Alba"
+                                 loading="lazy"
+                                 onclick="openLightbox(this.src)">
+                        </div>
+                    </div>
+                    
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#roomCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Zurück</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#roomCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Weiter</span>
+                </button>
+            </div>
+
+            <!-- Miniature -->
+            <div class="room-thumbnails mt-3">
+                
+                <img src="/static/images/stanze/alba/01.webp"
+                     class="room-thumb active"
+                     alt="Foto 1 von Alba"
+                     data-bs-target="#roomCarousel"
+                     data-bs-slide-to="0"
+                     loading="lazy"
+                     onclick="this.parentElement.querySelectorAll('.room-thumb').forEach(t => t.classList.remove('active')); this.classList.add('active');">
+                
+                <img src="/static/images/stanze/alba/02.webp"
+                     class="room-thumb "
+                     alt="Foto 2 von Alba"
+                     data-bs-target="#roomCarousel"
+                     data-bs-slide-to="1"
+                     loading="lazy"
+                     onclick="this.parentElement.querySelectorAll('.room-thumb').forEach(t => t.classList.remove('active')); this.classList.add('active');">
+                
+                <img src="/static/images/stanze/alba/03.webp"
+                     class="room-thumb "
+                     alt="Foto 3 von Alba"
+                     data-bs-target="#roomCarousel"
+                     data-bs-slide-to="2"
+                     loading="lazy"
+                     onclick="this.parentElement.querySelectorAll('.room-thumb').forEach(t => t.classList.remove('active')); this.classList.add('active');">
+                
+                <img src="/static/images/stanze/alba/04.webp"
+                     class="room-thumb "
+                     alt="Foto 4 von Alba"
+                     data-bs-target="#roomCarousel"
+                     data-bs-slide-to="3"
+                     loading="lazy"
+                     onclick="this.parentElement.querySelectorAll('.room-thumb').forEach(t => t.classList.remove('active')); this.classList.add('active');">
+                
+                <img src="/static/images/stanze/alba/05.webp"
+                     class="room-thumb "
+                     alt="Foto 5 von Alba"
+                     data-bs-target="#roomCarousel"
+                     data-bs-slide-to="4"
+                     loading="lazy"
+                     onclick="this.parentElement.querySelectorAll('.room-thumb').forEach(t => t.classList.remove('active')); this.classList.add('active');">
+                
+                <img src="/static/images/stanze/alba/06.webp"
+                     class="room-thumb "
+                     alt="Foto 6 von Alba"
+                     data-bs-target="#roomCarousel"
+                     data-bs-slide-to="5"
+                     loading="lazy"
+                     onclick="this.parentElement.querySelectorAll('.room-thumb').forEach(t => t.classList.remove('active')); this.classList.add('active');">
+                
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <h3>Details</h3>
+            <p>Ein komfortables, funktionales Zimmer, ideal für einen günstigen Aufenthalt ohne Verzicht auf Qualität.</p>
+
+            <ul class="list-group list-group-flush mb-4">
+                
+                <li class="list-group-item d-flex justify-content-between">
+                    <span><i class="bi bi-arrows-fullscreen me-2"></i>Größe</span>
+                    <strong>22 m²</strong>
+                </li>
+                
+                <li class="list-group-item d-flex justify-content-between">
+                    <span><i class="bi bi-people me-2"></i>Belegung</span>
+                    <strong class="text-end">2 Personen</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <span><i class="bi bi-droplet me-2"></i>Bad</span>
+                    <strong>Privat mit Dusche</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <span><i class="bi bi-eye me-2"></i>Ausblick</span>
+                    <strong>Straße</strong>
+                </li>
+            </ul>
+
+            
+            <h5 class="mb-3">Alles inklusive</h5>
+            <ul class="list-unstyled row row-cols-2 g-2 mb-4 servizi-stanza">
+                
+                <li class="col d-flex align-items-center">
+                    <i class="bi bi-droplet-half me-2"></i>Dusche mit Hydromassage
+                </li>
+                
+                <li class="col d-flex align-items-center">
+                    <i class="bi bi-thermometer-snow me-2"></i>Klimaanlage
+                </li>
+                
+                <li class="col d-flex align-items-center">
+                    <i class="bi bi-box me-2"></i>Eigener Kühlschrank im Zimmer
+                </li>
+                
+                <li class="col d-flex align-items-center">
+                    <i class="bi bi-tv me-2"></i>Fernseher
+                </li>
+                
+            </ul>
+            
+
+            
+            <div class="price-box p-4 rounded mb-4" style="background: linear-gradient(135deg, #DAA52022, #DAA52011);">
+                <p class="mb-1 text-muted">Preis pro Nacht</p>
+                
+                <p class="display-5 mb-0" style="color: #DAA520;"><small class="fs-5">ab</small> €110</p>
+                <p class="small text-muted mb-0 mt-1">Der Preis variiert je nach Saison: Fragen Sie uns nach dem Tarif für Ihre Termine.</p>
+                
+            </div>
+
+            <div class="d-grid gap-2">
+                <a href="https://wa.me/393496470473?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20die%20Verf%C3%BCgbarkeit%20von%20Alba%20anfragen"
+                   class="btn btn-lg" style="background-color: #DAA520; border-color: #DAA520; color: white;"
+                   target="_blank" rel="noopener">
+                    <i class="bi bi-whatsapp me-2"></i>Verfügbarkeit über WhatsApp anfragen
+                </a>
+                <a href="https://www.booking.com/hotel/it/b-amp-b-casa-ronga.it.html"
+                   class="btn btn-outline-primary" target="_blank" rel="noopener">
+                    Auf Booking.com buchen
+                </a>
+                <div class="text-center mt-2 small">
+                    <a href="tel:+393496470473" class="text-muted me-3"><i class="bi bi-telephone me-1"></i>349 647 0473</a>
+                    <a href="mailto:bnbcasaronga@gmail.com" class="text-muted"><i class="bi bi-envelope me-1"></i>E-Mail</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Vergrößertes Foto">
+</div>
+
+    </main>
+
+    
+    <a class="whatsapp-float" href="https://wa.me/393496470473?text=Guten%20Tag%2C%20ich%20h%C3%A4tte%20gerne%20Informationen%20%C3%BCber%20Casa%20Ronga"
+       target="_blank" rel="noopener" aria-label="Schreiben Sie uns auf WhatsApp" title="Schreiben Sie uns auf WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    
+    <div class="banner-cookie" id="banner-cookie" role="dialog" aria-live="polite" aria-label="Cookie-Hinweis" hidden>
+        <p class="mb-0">
+            Diese Website verwendet nur technische Hilfsmittel, die für ihren Betrieb nötig sind. Mit Ihrer Einwilligung laden wir auch die Karte von Google Maps, die eigene Cookies setzen kann.
+            <a href="/de/privacy/">Datenschutzerklärung</a>
+        </p>
+        <div class="banner-cookie-pulsanti">
+            <button type="button" class="btn btn-cookie" data-rifiuta-cookie>Ablehnen</button>
+            <button type="button" class="btn btn-cookie" data-accetta-cookie>Akzeptieren</button>
+        </div>
+    </div>
+
+    <footer class="p-4 mt-5 text-center">
+        <div class="container">
+            <p>© 2026 Casa Ronga B&B. Alle Rechte vorbehalten.</p>
+            <p>Via Giuseppe Paesano 3, 84125 Salerno (SA) | Tel.: 349 647 0473</p>
+            
+            <p class="small">CIN: IT065116B4LLPKNYIL · P.IVA 06344960650</p>
+            <p><a href="/de/privacy/">Datenschutzerklärung</a> · <a href="/de/crediti/">Bildnachweise</a> · <a href="#" id="preferenze-cookie">Cookie-Einstellungen</a></p>
+        </div>
+    </footer>
+
+    <script src="/static/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // === GESTIONE TEMA ===
+            const themeSwitcher = document.getElementById('theme-switcher');
+            const htmlElement = document.documentElement;
+
+            // Gestione del click sul pulsante: il CSS fa il resto in automatico
+            themeSwitcher.addEventListener('click', function () {
+                const activeTheme = htmlElement.getAttribute('data-theme');
+                const newTheme = activeTheme === 'dark' ? 'light' : 'dark';
+
+                htmlElement.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+            });
+
+            // === CONSENSO AI COOKIE ===
+            // La scelta resta nel browser per sei mesi (localStorage, nessun
+            // cookie). Solo con "accettato" viene caricata la mappa di Google.
+            (function () {
+                var CHIAVE = 'consenso-cookie';
+                var SEI_MESI = 182 * 24 * 60 * 60 * 1000;
+                var banner = document.getElementById('banner-cookie');
+                var mappe = document.querySelectorAll('[data-mappa]');
+                mappe.forEach(function (m) { m.dataset.invito = m.innerHTML; });
+
+                function sceltaSalvata() {
+                    try {
+                        var v = JSON.parse(localStorage.getItem(CHIAVE));
+                        if (!v || Date.now() - v.quando > SEI_MESI) { return null; }
+                        return v.scelta;
+                    } catch (e) { return null; }
+                }
+
+                function applica(scelta) {
+                    mappe.forEach(function (m) {
+                        if (scelta === 'accettato' && !m.querySelector('iframe')) {
+                            var cornice = document.createElement('iframe');
+                            cornice.src = m.dataset.src;
+                            cornice.title = m.dataset.titolo;
+                            cornice.width = 600; cornice.height = 450;
+                            cornice.style.border = 0;
+                            cornice.loading = 'lazy';
+                            cornice.allowFullscreen = true;
+                            cornice.referrerPolicy = 'no-referrer-when-downgrade';
+                            m.innerHTML = '';
+                            m.appendChild(cornice);
+                        } else if (scelta !== 'accettato' && m.querySelector('iframe')) {
+                            m.innerHTML = m.dataset.invito;
+                        }
+                    });
+                }
+
+                function scegli(scelta) {
+                    try { localStorage.setItem(CHIAVE, JSON.stringify({scelta: scelta, quando: Date.now()})); } catch (e) {}
+                    banner.hidden = true;
+                    applica(scelta);
+                }
+
+                // I pulsanti possono essere ricreati (segnaposto della mappa):
+                // si ascolta il clic sull'intera pagina.
+                document.addEventListener('click', function (e) {
+                    if (e.target.closest('[data-accetta-cookie]')) { scegli('accettato'); }
+                    else if (e.target.closest('[data-rifiuta-cookie]')) { scegli('rifiutato'); }
+                    else if (e.target.closest('#preferenze-cookie')) { e.preventDefault(); banner.hidden = false; }
+                });
+
+                var scelta = sceltaSalvata();
+                if (scelta) { applica(scelta); } else { banner.hidden = false; }
+            })();
+
+            // === EVENTI SCADUTI ===
+            // Nel sito esportato in file statici le pagine non vengono
+            // rigenerate ogni giorno: gli eventi finiti si tolgono qui.
+            (function () {
+                var d = new Date();
+                var oggi = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+                document.querySelectorAll('[data-scade]').forEach(function (el) {
+                    if (el.dataset.scade < oggi) { el.remove(); }
+                });
+                var sezione = document.querySelector('[data-sezione-eventi]');
+                if (sezione && !sezione.querySelector('[data-scade]')) { sezione.remove(); }
+            })();
+
+            // === VIDEO DI SFONDO ===
+            // Il video viene scaricato solo se ha senso mostrarlo. Su telefono
+            // sarebbero megabyte di traffico per un elemento nascosto, quindi
+            // l'elemento si toglie del tutto e resta la copertina.
+            const heroVideo = document.querySelector('.hero-video[data-src]');
+            if (heroVideo) {
+                const schermoGrande = window.matchMedia('(min-width: 768px)').matches;
+                const animazioniRidotte = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+                if (schermoGrande && !animazioniRidotte) {
+                    const sorgente = document.createElement('source');
+                    sorgente.src = heroVideo.dataset.src;
+                    sorgente.type = 'video/mp4';
+                    heroVideo.appendChild(sorgente);
+                    heroVideo.load();
+                } else {
+                    heroVideo.remove();
+                }
+            }
+
+            // === SFONDO DI CARICAMENTO DELLE FOTO ===
+            // Spegne l'animazione appena la foto è arrivata. Senza questo
+            // resterebbe accesa per sempre e si vedrebbe muoversi ai lati
+            // delle foto mostrate intere.
+            document.querySelectorAll('img[loading="lazy"]').forEach(function (foto) {
+                if (foto.complete && foto.naturalWidth > 0) {
+                    foto.classList.add('caricata');
+                } else {
+                    foto.addEventListener('load', function () {
+                        foto.classList.add('caricata');
+                    }, { once: true });
+                    // Anche se la foto non arriva, meglio fermare l'animazione
+                    // che lasciarla girare all'infinito.
+                    foto.addEventListener('error', function () {
+                        foto.classList.add('caricata');
+                    }, { once: true });
+                }
+            });
+
+            // === LIGHTBOX ===
+            window.openLightbox = function(src) {
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImg = document.getElementById('lightbox-img');
+                if (lightbox && lightboxImg) {
+                    lightboxImg.src = src;
+                    lightbox.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+            };
+
+            window.closeLightbox = function() {
+                const lightbox = document.getElementById('lightbox');
+                if (lightbox) {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            };
+
+            // Chiudi con ESC
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closeLightbox();
+                }
+            });
+
+            // === FILTRI GALLERIA ===
+            const filterBtns = document.querySelectorAll('.gallery-filters .btn');
+            const gallerySections = document.querySelectorAll('.gallery-section');
+
+            filterBtns.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Aggiorna bottoni attivi
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filtra sezioni
+                    gallerySections.forEach(function(section) {
+                        const category = section.getAttribute('data-category');
+                        if (filter === 'all' || category === filter) {
+                            section.style.display = 'block';
+                        } else {
+                            section.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

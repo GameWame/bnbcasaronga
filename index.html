@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Casa Ronga B&amp;B - Salerno</title>
+<link rel="canonical" href="https://www.bnbcasaronga.com/it/">
+<script>
+(function () {
+    var lingue = ['it', 'en', 'fr', 'de', 'es'];
+    var scelta = 'it';
+    var preferite = navigator.languages || [navigator.language || 'it'];
+    for (var i = 0; i < preferite.length; i++) {
+        var codice = preferite[i].slice(0, 2).toLowerCase();
+        if (lingue.indexOf(codice) !== -1) { scelta = codice; break; }
+    }
+    location.replace('/' + scelta + '/');
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/it/"></noscript>
+</head>
+<body><p><a href="/it/">Casa Ronga B&amp;B</a></p></body>
+</html>

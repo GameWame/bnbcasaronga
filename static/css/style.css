@@ -1,0 +1,788 @@
+/* ============================================= */
+/* == 1. DEFINIZIONE DELLE VARIABILI DI COLORE == */
+/* ============================================= */
+
+/* Tema Chiaro (Default) */
+:root {
+    /* Palette estratta dal Logo */
+    --background-color: #F6F4EB; /* Il panna del logo */
+    --primary-color: #E9B44C;    /* Il giallo ocra del sole/finestre */
+    --text-color: #333333;       /* Grigio antracite per i testi */
+    --accent-dark: #454545;      /* Il colore delle linee del logo */
+
+    /* Elementi UI */
+    --card-bg: #ffffff;
+    --card-shadow: rgba(69, 69, 69, 0.1);
+    --navbar-bg: #F6F4EB;
+    --footer-bg: #333333;
+    --footer-text: #F6F4EB;
+}
+
+/* Tema Scuro */
+[data-theme="dark"] {
+    --background-color: #1a1a1a;
+    --text-color: #F6F4EB;
+    --primary-color: #E9B44C;
+    --card-bg: #242424;
+    --card-shadow: rgba(0, 0, 0, 0.6);
+    --navbar-bg: #242424;
+    --footer-bg: #2b2b2b;
+    --footer-text: #F6F4EB;
+    --accent-dark: #F6F4EB;
+}
+
+/* ============================================= */
+/* == 2. STILI GENERALI E TIPOGRAFIA          == */
+/* ============================================= */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Titoli in stile "resort": carattere serif, maiuscole spaziate.
+   Il testo corrente resta in Montserrat, piu' leggibile. */
+h1, h2, h3, .section-title, .gallery-section-title {
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+.section-title {
+    color: var(--accent-dark);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 2rem;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.hero-section h1, .activities-hero h1 {
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+}
+
+/* Riga piccola dorata sopra i titoli di sezione ("Il territorio", "In programma") */
+.kicker {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    margin-bottom: 0.6rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--primary-color);
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section-title.text-start::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+/* Testi secondari normali e in tema scuro */
+[data-theme="dark"] .text-muted {
+    color: rgba(246, 244, 235, 0.6) !important;
+}
+
+/* ============================================= */
+/* == 3. GESTIONE VISIVA LOGHI E ICONE TEMA   == */
+/* ============================================= */
+
+/* Di default (tema chiaro), nascondi gli elementi dark */
+.theme-icon-dark,
+.logo-dark-mode {
+    display: none !important;
+}
+
+/* Quando il tema è scuro, nascondi quelli light e mostra quelli dark */
+[data-theme="dark"] .theme-icon-light,
+[data-theme="dark"] .logo-light-mode {
+    display: none !important;
+}
+
+[data-theme="dark"] .theme-icon-dark,
+[data-theme="dark"] .logo-dark-mode {
+    display: inline-block !important;
+}
+
+/* ============================================= */
+/* == 4. NAVBAR CON EFFETTO VETRO             == */
+/* ============================================= */
+
+.navbar {
+    background-color: rgba(246, 244, 235, 0.9) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 2px 4px var(--card-shadow);
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Vetro scuro per la dark mode */
+[data-theme="dark"] .navbar {
+    background-color: rgba(36, 36, 36, 0.9) !important; /* #242424 trasparente */
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--text-color) !important;
+}
+
+/* ============================================= */
+/* == 5. ELEMENTI UI: CARD E PULSANTI         == */
+/* ============================================= */
+
+/* Card */
+.card {
+    transition: transform 0.2s, background-color 0.3s;
+    border: none;
+    background-color: var(--card-bg);
+    box-shadow: 0 4px 8px var(--card-shadow);
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card-title, .card-text, .list-group-item {
+    color: var(--text-color);
+    background-color: transparent;
+}
+
+/* Pulsanti coordinati */
+.btn-primary {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: #333 !important;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-dark) !important;
+    border-color: var(--accent-dark) !important;
+    color: #fff !important;
+}
+
+/* ============================================= */
+/* == 6. SEZIONI HERO E VIDEO                 == */
+/* ============================================= */
+
+.hero-section {
+    height: 70vh; /* Uniformato a 70vh */
+    position: relative;
+    overflow: hidden;
+    /* L'immagine arriva dal template: è la copertina del video se c'è,
+       altrimenti una foto della struttura. */
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Le regole del video di sfondo stanno tutte nella sezione in fondo al file,
+   insieme al ritaglio e al comportamento su telefono. */
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-content, .hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Hero Pagina Attività */
+.activities-hero {
+    height: 40vh;
+    position: relative;   /* serve al video, che si posiziona qui dentro */
+    overflow: hidden;
+    background-color: #1a3c6e;
+    /* L'immagine arriva dal template: è la copertina del video se c'è,
+       altrimenti una foto della struttura. */
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* ============================================= */
+/* == 7. HOMEPAGE & COMPONENTI STANZE         == */
+/* ============================================= */
+
+.room-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.room-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.room-icon-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.price-tag {
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.price-tag strong {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+
+/* Riquadro della foto nel carosello.
+   Proporzione 3:2, la stessa degli scatti orizzontali, che quindi lo
+   riempiono esattamente. Le foto verticali si vedono intere al centro. */
+.room-foto {
+    position: relative;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    background-color: var(--accent-dark);
+}
+
+/* Riempimento sfocato dei lati, quando lo scatto è verticale.
+   È disegnato dalla CSS con lo stesso file della foto, che a quel punto
+   il browser ha già in memoria: niente seconda immagine da scaricare e
+   nessun comparire in ritardo. Deborda oltre il riquadro per non mostrare
+   i bordi ammorbiditi dalla sfocatura. */
+.room-foto::before {
+    content: '';
+    position: absolute;
+    inset: -8%;
+    background-image: var(--foto);
+    background-size: cover;
+    background-position: center;
+    filter: blur(14px) brightness(0.5);
+}
+
+/* La foto vera: intera, mai tagliata, sopra al riempimento. */
+.room-foto-intera {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.room-thumbnails {
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding: 0.5rem 0;
+}
+
+.room-thumb {
+    width: 70px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.2s, transform 0.2s;
+    flex-shrink: 0;
+}
+
+.room-thumb:hover, .room-thumb.active {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.room-thumb.active {
+    border: 2px solid var(--primary-color);
+}
+
+.price-box {
+    text-align: center;
+}
+
+/* ============================================= */
+/* == 8. PAGINA ATTIVITÀ & MAPPA              == */
+/* ============================================= */
+
+.activity-card .card {
+    transition: transform 0.2s;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.activity-card .card:hover {
+    transform: translateY(-5px);
+}
+
+.cta-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-dark));
+    padding: 3rem;
+}
+
+.map-responsive {
+    overflow: hidden; padding-bottom: 75%; position: relative; height: 0;
+    border-radius: 8px; box-shadow: 0 4px 8px var(--card-shadow);
+}
+
+.map-responsive iframe {
+    left: 0; top: 0; height: 100%; width: 100%; position: absolute;
+}
+
+/* ============================================= */
+/* == 9. GALLERIA E LIGHTBOX                  == */
+/* ============================================= */
+
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.gallery-filters .btn {
+    border-radius: 20px;
+}
+
+.gallery-filters .btn.active, .filter-btn.active {
+    background-color: var(--primary-color);
+    color: #333;
+}
+
+.gallery-section {
+    margin-bottom: 3rem;
+}
+
+.gallery-section-title {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+    aspect-ratio: 4/3;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.gallery-item-overlay span {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.gallery-item:hover .gallery-item-overlay {
+    opacity: 1;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 3rem;
+    color: white;
+    cursor: pointer;
+    z-index: 10001;
+    line-height: 1;
+}
+
+.lightbox-close:hover {
+    color: #ccc;
+}
+
+/* ============================================= */
+/* == 10. GOOGLE TRANSLATE FIX & LINGUA       == */
+/* ============================================= */
+
+.dropdown-menu {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-shadow);
+}
+
+.dropdown-item {
+    color: var(--text-color);
+}
+
+.dropdown-item:hover {
+    background-color: var(--primary-color);
+    color: #333;
+}
+
+/* Fix estetici di Google Translate */
+.goog-te-banner-frame, .skiptranslate, .goog-te-gadget {
+    display: none !important;
+}
+body {
+    top: 0 !important;
+}
+
+/* ============================================= */
+/* == 11. FOOTER E ALTRE UTILITÀ              == */
+/* ============================================= */
+
+footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    transition: background-color 0.3s;
+}
+
+/* Sfondo animato mostrato mentre la foto sta arrivando.
+   Vale solo finché l'immagine non è caricata: la classe "caricata" viene
+   aggiunta dal javascript in base.html quando il file è pronto.
+   Senza quella condizione l'animazione restava accesa per sempre, e sulle
+   foto mostrate intere si vedeva muoversi ai lati dell'immagine. */
+img[loading="lazy"]:not(.caricata) {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+[data-theme="dark"] img[loading="lazy"]:not(.caricata) {
+    background: linear-gradient(90deg, #242424 25%, #333333 50%, #242424 75%);
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+/* ============================================= */
+/* == 12. RESPONSIVE FIXES                    == */
+/* ============================================= */
+
+@media (max-width: 768px) {
+    /* Su telefono il riquadro è più alto: una foto verticale dentro un 3:2
+       largo 375px verrebbe minuscola. */
+    .room-foto {
+        aspect-ratio: 4 / 3;
+    }
+    .hero-section {
+        height: 50vh;
+    }
+    .gallery-item {
+        aspect-ratio: 1/1;
+    }
+}
+/* ============================================= */
+/* == 6. CONVENZIONI ED EVENTI                == */
+/* ============================================= */
+
+/* Card convenzione: niente foto, l'informazione è lo sconto */
+.convenzione-card {
+    border-left: 4px solid var(--primary-color) !important;
+    transition: transform 0.2s;
+}
+.convenzione-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Lo sconto è il motivo per cui si legge la card: va visto per primo.
+   Testo scuro sull'oro: il bianco su questo giallo è illeggibile. */
+.sconto-badge {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 0.4rem 0.9rem;
+    border-radius: 2rem;
+    font-weight: 700;
+    background-color: var(--primary-color);
+    color: #2b2b2b;
+}
+
+/* Icone decorative nel colore del marchio, non nel blu di Bootstrap */
+.convenzione-card i,
+.evento-card .evento-data i {
+    color: var(--primary-color) !important;
+}
+
+/* Card evento: riga orizzontale, la data in evidenza */
+.evento-card {
+    border-left: 4px solid var(--primary-color) !important;
+}
+.evento-data {
+    flex-shrink: 0;
+    width: 56px;
+}
+
+/* ============================================= */
+/* == 7. VIDEO DELLA HOMEPAGE                 == */
+/* ============================================= */
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* Su "Cosa Fare" la fascia visibile è bassa (40vh): centrata mostrerebbe
+   solo mare e cielo, quindi il ritaglio scende verso il porto e la città. */
+.activities-hero { background-position: center 78%; }
+.activities-hero .hero-video { object-position: center 78%; }
+
+/* Su telefono il video non parte: pesa sul traffico dati e iOS spesso lo
+   blocca comunque. Resta la copertina, che è lo stesso fotogramma. */
+@media (max-width: 767.98px) {
+    .hero-video { display: none; }
+}
+
+/* Chi ha chiesto al sistema di ridurre le animazioni non vuole video che
+   partono da soli. */
+@media (prefers-reduced-motion: reduce) {
+    .hero-video { display: none; }
+}
+
+
+/* Elenco stanze: la foto riempie la sua colonna su schermo grande e
+   diventa una fascia in cima alla scheda su telefono, dove prima era
+   semplicemente nascosta. */
+.room-row-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ============================================= */
+/* == 8. INTESTAZIONE E HERO SU TELEFONO      == */
+/* ============================================= */
+
+/* Tema e lingua affiancati al logo, senza il riquadro del bottone */
+.navbar-utility .btn {
+    padding: 0.25rem 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+    /* --- Intestazione compatta ---
+       Logo e comandi occupavano 327px dei 375 disponibili: su un telefono
+       stretto, o col testo di sistema ingrandito, la barra andava a capo
+       e i comandi finivano su una seconda riga. */
+    .navbar-brand img { height: 30px !important; }
+    .navbar-brand span { font-size: 1rem; }
+    .navbar-utility .btn { padding: 0.2rem 0.35rem; }
+    .navbar-utility .dropdown-toggle::after { display: none; }
+    .navbar-toggler { padding: 0.25rem 0.5rem; }
+
+    /* --- Hero ---
+       Il titolo copriva foto e video: rimpicciolito, e la velatura passa
+       da 0.5 a 0.35 così l'immagine dietro si vede davvero. */
+    .hero-section h1,
+    .activities-hero h1 {
+        font-size: 1.45rem;
+        margin-bottom: 0.4rem;
+    }
+    .hero-section .lead,
+    .activities-hero .lead {
+        font-size: 0.85rem;
+        margin-bottom: 0;
+    }
+    .hero-overlay { background: rgba(0, 0, 0, 0.35); }
+
+    /* Su telefono la foto della stanza diventa una fascia in cima */
+    .room-row-img { height: 200px; }
+    .activities-hero { height: 34vh; }
+}
+
+/* ============================================= */
+/* == WHATSAPP FISSO, LUOGHI ED EVENTI CON FOTO == */
+/* ============================================= */
+
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25D366;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.9rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+    z-index: 1030;
+    transition: transform 0.15s;
+}
+.whatsapp-float:hover, .whatsapp-float:focus { color: #fff; transform: scale(1.08); }
+
+/* Schede dei luoghi da vedere e degli eventi */
+.luogo-card img, .luogo-card .luogo-icona {
+    height: 210px;
+    object-fit: cover;
+    width: 100%;
+}
+.luogo-card .luogo-icona {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-dark));
+    color: #fff;
+    font-size: 3.5rem;
+}
+.luogo-card .card-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.luogo-distanza {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+.evento-foto {
+    width: 100%;
+    height: 100%;
+    min-height: 240px;
+    object-fit: cover;
+}
+.evento-card h5, .evento-card .h5 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+@media (max-width: 767.98px) {
+    .evento-foto { min-height: 0; height: 220px; }
+    .whatsapp-float { width: 52px; height: 52px; font-size: 1.7rem; right: 14px; bottom: 14px; }
+}
+
+/* ============================================= */
+/* == BANNER DEI COOKIE E SEGNAPOSTO MAPPA     == */
+/* ============================================= */
+
+.banner-cookie {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: 880px;
+    margin: 0 auto;
+    z-index: 1080;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: var(--card-bg);
+    color: var(--text-color);
+    border-radius: 10px;
+    border-top: 3px solid var(--primary-color);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+    font-size: 0.9rem;
+}
+.banner-cookie[hidden] { display: none; }
+.banner-cookie a { color: inherit; text-decoration: underline; }
+.banner-cookie-pulsanti { display: flex; gap: 0.5rem; flex-shrink: 0; }
+/* Accetta e Rifiuta hanno volutamente lo stesso aspetto */
+.btn-cookie {
+    background: var(--accent-dark);
+    color: var(--background-color);
+    border: none;
+    font-weight: 700;
+    padding: 0.5rem 1.1rem;
+}
+.btn-cookie:hover, .btn-cookie:focus { background: var(--primary-color); color: #333; }
+
+.mappa-invito {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    background: var(--card-bg);
+    color: var(--text-color);
+}
+.mappa-invito .bi-geo-alt-fill { color: var(--primary-color); }
+
+/* Finche' il banner e' aperto, il pulsante WhatsApp sale sopra di lui */
+body:has(.banner-cookie:not([hidden])) .whatsapp-float { bottom: 110px; }
+
+@media (max-width: 767.98px) {
+    .banner-cookie { flex-direction: column; align-items: stretch; left: 10px; right: 10px; bottom: 10px; }
+    .banner-cookie-pulsanti .btn { flex: 1; }
+    body:has(.banner-cookie:not([hidden])) .whatsapp-float { bottom: 240px; }
+}

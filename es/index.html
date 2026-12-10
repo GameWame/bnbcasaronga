@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenidos a Casa Ronga - B&B con encanto en Salerno</title>
+    <meta name="description" content="B&B de gestión familiar en el centro de Salerno, a dos pasos del paseo marítimo y de las conexiones con la Costa Amalfitana.">
+
+    <script>
+        (function() {
+            var savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+
+    <style>
+        .theme-icon-dark, .logo-dark-mode { display: none !important; }
+        [data-theme="dark"] .theme-icon-light, [data-theme="dark"] .logo-light-mode { display: none !important; }
+        [data-theme="dark"] .theme-icon-dark, [data-theme="dark"] .logo-dark-mode { display: inline-block !important; }
+    </style>
+
+    
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Casa Ronga B&B">
+    <meta property="og:locale" content="es">
+    <meta property="og:title" content="Bienvenidos a Casa Ronga - B&B con encanto en Salerno">
+    <meta property="og:description" content="B&B de gestión familiar en el centro de Salerno, a dos pasos del paseo marítimo y de las conexiones con la Costa Amalfitana.">
+    <meta property="og:url" content="https://www.bnbcasaronga.com/es/">
+    <meta property="og:image" content="https://www.bnbcasaronga.com/static/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/static/images/logo_light_new.png">
+    <link rel="preload" as="image" href="/static/images/logo_light_new.png">
+    <link rel="preload" as="image" href="/static/images/logo_dark_new.png">
+
+    
+    
+    <link rel="canonical" href="https://www.bnbcasaronga.com/es/">
+    
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BedAndBreakfast", "address": {"@type": "PostalAddress", "addressCountry": "IT", "addressLocality": "Salerno", "addressRegion": "SA", "postalCode": "84125", "streetAddress": "Via Giuseppe Paesano 3"}, "availableLanguage": ["it", "en", "fr", "de", "es"], "email": "bnbcasaronga@gmail.com", "geo": {"@type": "GeoCoordinates", "latitude": 40.67407, "longitude": 14.7645}, "image": "https://www.bnbcasaronga.com/static/images/og-image.jpg", "name": "Casa Ronga B\u0026B", "numberOfRooms": 4, "telephone": "+393496470473", "url": "https://www.bnbcasaronga.com/it/"}</script>
+
+
+    
+    
+        
+    <link rel="alternate" hreflang="it" href="https://www.bnbcasaronga.com/it/">
+        
+    <link rel="alternate" hreflang="en" href="https://www.bnbcasaronga.com/en/">
+        
+    <link rel="alternate" hreflang="fr" href="https://www.bnbcasaronga.com/fr/">
+        
+    <link rel="alternate" hreflang="de" href="https://www.bnbcasaronga.com/de/">
+        
+    <link rel="alternate" hreflang="es" href="https://www.bnbcasaronga.com/es/">
+        
+    <link rel="alternate" hreflang="x-default" href="https://www.bnbcasaronga.com/it/">
+    
+
+    
+    <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/static/vendor/fonts/fonts.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/es/">
+                <img src="/static/images/logo_light_new.png" alt="Logo Casa Ronga" class="me-2 logo-light-mode" style="height: 40px; width: auto; object-fit: contain;">
+                <img src="/static/images/logo_dark_new.png" alt="Logo Casa Ronga" class="me-2 logo-dark-mode" style="height: 40px; width: auto; object-fit: contain;">
+                <span>Casa Ronga</span>
+            </a>
+            
+            <div class="navbar-utility d-flex align-items-center ms-auto order-lg-last">
+                <button class="btn nav-link" id="theme-switcher" aria-label="Cambiar tema claro/oscuro">
+                    <i class="bi bi-sun-fill theme-icon-light"></i>
+                    <i class="bi bi-moon-stars-fill theme-icon-dark"></i>
+                </button>
+
+                <div class="dropdown">
+                    <button class="btn nav-link dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-globe2"></i> <span>ES</span>
+                    </button>
+                    
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/it/"
+                               hreflang="it" lang="it">Italiano</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/en/"
+                               hreflang="en" lang="en">English</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/fr/"
+                               hreflang="fr" lang="fr">Français</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item "
+                               href="/de/"
+                               hreflang="de" lang="de">Deutsch</a>
+                        </li>
+                        
+                        <li>
+                            <a class="dropdown-item active"
+                               href="/es/"
+                               hreflang="es" lang="es">Español</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+
+                <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir el menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/es/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/es/attivita/">Qué hacer</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/es/stanze/">Habitaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/es/galleria/">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/es/contatti/">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        
+<header class="hero-section text-center text-white d-flex align-items-center justify-content-center"
+        style="background-image: url('/static/images/hero-poster.jpg');">
+    
+    
+    <video class="hero-video" autoplay muted loop playsinline preload="none"
+           data-src="/static/video/hero.mp4"
+           poster="/static/images/hero-poster.jpg"
+           aria-hidden="true" tabindex="-1"></video>
+    
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+        <h1 class="display-3">Bienvenidos a Casa Ronga</h1>
+        <p class="lead">Por encima de todo, en el corazón de Salerno</p>
+    </div>
+</header>
+
+<div class="container my-5">
+
+    <section class="text-center mb-5">
+        <h2 class="section-title">Una estancia inolvidable</h2>
+        <p class="lead text-muted">
+            A dos pasos del centro histórico, del paseo marítimo y de las conexiones con la Costa Amalfitana.<br>
+            Casa Ronga os acoge con calidez y hospitalidad auténtica.
+        </p>
+    </section>
+
+    <section class="mb-5">
+        <div class="text-center">
+            <span class="kicker">Cuatro habitaciones, cuatro nombres de mar y de viento</span>
+            <h2 class="section-title mb-4">Nuestras habitaciones</h2>
+        </div>
+        <div class="row">
+            
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 room-card">
+                    <div class="room-icon-badge" style="background-color: #B8860B;">
+                        🌬️
+                    </div>
+                    <img src="/static/images/stanze/scirocco/01.webp"
+                         class="card-img-top"
+                         alt="Scirocco"
+                         loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title" style="color: #B8860B;">Scirocco</h5>
+                        <p class="card-text small text-muted">Confort y tranquilidad para vuestra estancia</p>
+                        <p class="small mb-1"><i class="bi bi-people me-1"></i>1 persona</p>
+                        
+                        <p class="price-tag mt-auto">desde <strong>€64</strong>/noche</p>
+                        
+                        <a href="/es/stanza/scirocco/" class="btn btn-outline-primary mt-2">Descubrir</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 room-card">
+                    <div class="room-icon-badge" style="background-color: #DAA520;">
+                        🌅
+                    </div>
+                    <img src="/static/images/stanze/alba/01.webp"
+                         class="card-img-top"
+                         alt="Alba"
+                         loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title" style="color: #DAA520;">Alba</h5>
+                        <p class="card-text small text-muted">Acogedora y funcional</p>
+                        <p class="small mb-1"><i class="bi bi-people me-1"></i>2 personas</p>
+                        
+                        <p class="price-tag mt-auto">desde <strong>€110</strong>/noche</p>
+                        
+                        <a href="/es/stanza/alba/" class="btn btn-outline-primary mt-2">Descubrir</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 room-card">
+                    <div class="room-icon-badge" style="background-color: #2E5EAA;">
+                        🌊
+                    </div>
+                    <img src="/static/images/stanze/marea/01.webp"
+                         class="card-img-top"
+                         alt="Marea"
+                         loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title" style="color: #2E5EAA;">Marea</h5>
+                        <p class="card-text small text-muted">Amplios espacios y vistas al golfo de Salerno</p>
+                        <p class="small mb-1"><i class="bi bi-people me-1"></i>3 personas</p>
+                        
+                        <p class="price-tag mt-auto">desde <strong>€171</strong>/noche</p>
+                        
+                        <a href="/es/stanza/marea/" class="btn btn-outline-primary mt-2">Descubrir</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 room-card">
+                    <div class="room-icon-badge" style="background-color: #DC143C;">
+                        🪸
+                    </div>
+                    <img src="/static/images/stanze/corallo/01.webp"
+                         class="card-img-top"
+                         alt="Corallo"
+                         loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title" style="color: #DC143C;">Corallo</h5>
+                        <p class="card-text small text-muted">Elegancia, confort y vistas al golfo</p>
+                        <p class="small mb-1"><i class="bi bi-people me-1"></i>2 personas</p>
+                        
+                        <p class="price-tag mt-auto">desde <strong>€121</strong>/noche</p>
+                        
+                        <a href="/es/stanza/corallo/" class="btn btn-outline-primary mt-2">Descubrir</a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    
+    
+    <section class="mb-5">
+        <div class="text-center">
+            <span class="kicker">El territorio</span>
+            <h2 class="section-title mb-4">Qué hacer en Salerno</h2>
+        </div>
+
+        
+        
+        <div class="card border-0 shadow-sm evento-card overflow-hidden mb-4" data-scade="2027-01-20">
+            <div class="row g-0">
+                
+                <div class="col-md-6"><img src="/static/images/eventi/luci-artista.webp" class="evento-foto" alt="Luci d&#39;Artista" loading="lazy"></div>
+                
+                <div class="col-md-6">
+                    <div class="card-body p-4 p-lg-5 d-flex flex-column h-100">
+                        <span class="kicker mb-2">Próximamente</span>
+                        <h3 class="h5 mb-2">Luci d&#39;Artista</h3>
+                        <p class="small text-primary fw-bold mb-2">
+                            Del 15 de noviembre de 2026 al 20 de enero de 2027
+                        </p>
+                        <p class="text-muted">De noviembre a enero las instalaciones luminosas convierten el centro de Salerno en un museo al aire libre: la Villa Comunale, el paseo marítimo, las calles comerciales. Casa Ronga está en el corazón del recorrido.</p>
+                        <a href="/es/attivita/#eventi" class="btn btn-outline-primary mt-auto align-self-start">Todos los eventos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+        
+        <div class="row g-4">
+            
+            <div class="col-md-4">
+                <div class="card h-100 luogo-card">
+                    
+                    <img src="/static/images/luoghi/lungomare.webp" class="card-img-top" alt="Lungomare Trieste" loading="lazy">
+                    
+                    <div class="card-body">
+                        <span class="luogo-distanza mb-1"><i class="bi bi-signpost-2 me-1"></i>5 min a pie</span>
+                        <h3 class="card-title mb-2">Lungomare Trieste</h3>
+                        <p class="card-text text-muted small">Uno de los paseos marítimos más largos de Italia: palmeras, bancos y el golfo delante, del puerto a la playa de Santa Teresa.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card h-100 luogo-card">
+                    
+                    <img src="/static/images/luoghi/centro-storico.webp" class="card-img-top" alt="Centro storico e Via dei Mercanti" loading="lazy">
+                    
+                    <div class="card-body">
+                        <span class="luogo-distanza mb-1"><i class="bi bi-signpost-2 me-1"></i>5 min a pie</span>
+                        <h3 class="card-title mb-2">Centro storico e Via dei Mercanti</h3>
+                        <p class="card-text text-muted small">Callejones medievales, tiendas, pastelerías y aperitivo en la plaza: el corazón de Salerno empieza a dos pasos de Casa Ronga.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card h-100 luogo-card">
+                    
+                    <img src="/static/images/luoghi/duomo.webp" class="card-img-top" alt="Duomo di San Matteo" loading="lazy">
+                    
+                    <div class="card-body">
+                        <span class="luogo-distanza mb-1"><i class="bi bi-signpost-2 me-1"></i>10 min a pie</span>
+                        <h3 class="card-title mb-2">Duomo di San Matteo</h3>
+                        <p class="card-text text-muted small">La catedral normanda de 1084 guarda la cripta del apóstol Mateo y un atrio con columnas antiguas: el monumento símbolo de la ciudad.</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        
+
+        <div class="text-center mt-4">
+            <a href="/es/attivita/" class="btn btn-primary btn-lg">Descubre qué hacer <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+    </section>
+    
+
+</div>
+
+    </main>
+
+    
+    <a class="whatsapp-float" href="https://wa.me/393496470473?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Casa%20Ronga"
+       target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    
+    <div class="banner-cookie" id="banner-cookie" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
+        <p class="mb-0">
+            Este sitio solo usa herramientas técnicas necesarias para su funcionamiento. Con tu consentimiento cargamos también el mapa de Google Maps, que puede instalar sus propias cookies.
+            <a href="/es/privacy/">Política de Privacidad</a>
+        </p>
+        <div class="banner-cookie-pulsanti">
+            <button type="button" class="btn btn-cookie" data-rifiuta-cookie>Rechazar</button>
+            <button type="button" class="btn btn-cookie" data-accetta-cookie>Aceptar</button>
+        </div>
+    </div>
+
+    <footer class="p-4 mt-5 text-center">
+        <div class="container">
+            <p>© 2026 Casa Ronga B&B. Todos los derechos reservados.</p>
+            <p>Via Giuseppe Paesano 3, 84125 Salerno (SA) | Tel.: 349 647 0473</p>
+            
+            <p class="small">CIN: IT065116B4LLPKNYIL · P.IVA 06344960650</p>
+            <p><a href="/es/privacy/">Política de Privacidad</a> · <a href="/es/crediti/">Créditos fotográficos</a> · <a href="#" id="preferenze-cookie">Preferencias de cookies</a></p>
+        </div>
+    </footer>
+
+    <script src="/static/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // === GESTIONE TEMA ===
+            const themeSwitcher = document.getElementById('theme-switcher');
+            const htmlElement = document.documentElement;
+
+            // Gestione del click sul pulsante: il CSS fa il resto in automatico
+            themeSwitcher.addEventListener('click', function () {
+                const activeTheme = htmlElement.getAttribute('data-theme');
+                const newTheme = activeTheme === 'dark' ? 'light' : 'dark';
+
+                htmlElement.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+            });
+
+            // === CONSENSO AI COOKIE ===
+            // La scelta resta nel browser per sei mesi (localStorage, nessun
+            // cookie). Solo con "accettato" viene caricata la mappa di Google.
+            (function () {
+                var CHIAVE = 'consenso-cookie';
+                var SEI_MESI = 182 * 24 * 60 * 60 * 1000;
+                var banner = document.getElementById('banner-cookie');
+                var mappe = document.querySelectorAll('[data-mappa]');
+                mappe.forEach(function (m) { m.dataset.invito = m.innerHTML; });
+
+                function sceltaSalvata() {
+                    try {
+                        var v = JSON.parse(localStorage.getItem(CHIAVE));
+                        if (!v || Date.now() - v.quando > SEI_MESI) { return null; }
+                        return v.scelta;
+                    } catch (e) { return null; }
+                }
+
+                function applica(scelta) {
+                    mappe.forEach(function (m) {
+                        if (scelta === 'accettato' && !m.querySelector('iframe')) {
+                            var cornice = document.createElement('iframe');
+                            cornice.src = m.dataset.src;
+                            cornice.title = m.dataset.titolo;
+                            cornice.width = 600; cornice.height = 450;
+                            cornice.style.border = 0;
+                            cornice.loading = 'lazy';
+                            cornice.allowFullscreen = true;
+                            cornice.referrerPolicy = 'no-referrer-when-downgrade';
+                            m.innerHTML = '';
+                            m.appendChild(cornice);
+                        } else if (scelta !== 'accettato' && m.querySelector('iframe')) {
+                            m.innerHTML = m.dataset.invito;
+                        }
+                    });
+                }
+
+                function scegli(scelta) {
+                    try { localStorage.setItem(CHIAVE, JSON.stringify({scelta: scelta, quando: Date.now()})); } catch (e) {}
+                    banner.hidden = true;
+                    applica(scelta);
+                }
+
+                // I pulsanti possono essere ricreati (segnaposto della mappa):
+                // si ascolta il clic sull'intera pagina.
+                document.addEventListener('click', function (e) {
+                    if (e.target.closest('[data-accetta-cookie]')) { scegli('accettato'); }
+                    else if (e.target.closest('[data-rifiuta-cookie]')) { scegli('rifiutato'); }
+                    else if (e.target.closest('#preferenze-cookie')) { e.preventDefault(); banner.hidden = false; }
+                });
+
+                var scelta = sceltaSalvata();
+                if (scelta) { applica(scelta); } else { banner.hidden = false; }
+            })();
+
+            // === EVENTI SCADUTI ===
+            // Nel sito esportato in file statici le pagine non vengono
+            // rigenerate ogni giorno: gli eventi finiti si tolgono qui.
+            (function () {
+                var d = new Date();
+                var oggi = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+                document.querySelectorAll('[data-scade]').forEach(function (el) {
+                    if (el.dataset.scade < oggi) { el.remove(); }
+                });
+                var sezione = document.querySelector('[data-sezione-eventi]');
+                if (sezione && !sezione.querySelector('[data-scade]')) { sezione.remove(); }
+            })();
+
+            // === VIDEO DI SFONDO ===
+            // Il video viene scaricato solo se ha senso mostrarlo. Su telefono
+            // sarebbero megabyte di traffico per un elemento nascosto, quindi
+            // l'elemento si toglie del tutto e resta la copertina.
+            const heroVideo = document.querySelector('.hero-video[data-src]');
+            if (heroVideo) {
+                const schermoGrande = window.matchMedia('(min-width: 768px)').matches;
+                const animazioniRidotte = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+                if (schermoGrande && !animazioniRidotte) {
+                    const sorgente = document.createElement('source');
+                    sorgente.src = heroVideo.dataset.src;
+                    sorgente.type = 'video/mp4';
+                    heroVideo.appendChild(sorgente);
+                    heroVideo.load();
+                } else {
+                    heroVideo.remove();
+                }
+            }
+
+            // === SFONDO DI CARICAMENTO DELLE FOTO ===
+            // Spegne l'animazione appena la foto è arrivata. Senza questo
+            // resterebbe accesa per sempre e si vedrebbe muoversi ai lati
+            // delle foto mostrate intere.
+            document.querySelectorAll('img[loading="lazy"]').forEach(function (foto) {
+                if (foto.complete && foto.naturalWidth > 0) {
+                    foto.classList.add('caricata');
+                } else {
+                    foto.addEventListener('load', function () {
+                        foto.classList.add('caricata');
+                    }, { once: true });
+                    // Anche se la foto non arriva, meglio fermare l'animazione
+                    // che lasciarla girare all'infinito.
+                    foto.addEventListener('error', function () {
+                        foto.classList.add('caricata');
+                    }, { once: true });
+                }
+            });
+
+            // === LIGHTBOX ===
+            window.openLightbox = function(src) {
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImg = document.getElementById('lightbox-img');
+                if (lightbox && lightboxImg) {
+                    lightboxImg.src = src;
+                    lightbox.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+            };
+
+            window.closeLightbox = function() {
+                const lightbox = document.getElementById('lightbox');
+                if (lightbox) {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            };
+
+            // Chiudi con ESC
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closeLightbox();
+                }
+            });
+
+            // === FILTRI GALLERIA ===
+            const filterBtns = document.querySelectorAll('.gallery-filters .btn');
+            const gallerySections = document.querySelectorAll('.gallery-section');
+
+            filterBtns.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Aggiorna bottoni attivi
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filtra sezioni
+                    gallerySections.forEach(function(section) {
+                        const category = section.getAttribute('data-category');
+                        if (filter === 'all' || category === filter) {
+                            section.style.display = 'block';
+                        } else {
+                            section.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
